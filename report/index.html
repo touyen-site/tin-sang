@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Report tin sáng</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Baloo+2:wght@500;700&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="../common.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:#24402f}
+main{max-width:680px;margin:auto;padding:16px 12px 32px}
+header,section,.card{background:rgba(255,255,255,.94);border-radius:18px;border:1px solid #e1ede0}
+header{padding:16px 18px;border-top:4px solid #ffcc33}h1{margin:0;font-size:24px;color:#1f7a45}header p{margin:6px 0 0}
+section{padding:6px 18px 14px;margin-top:14px}h2{font-size:19px;color:#1f7a45;margin:12px 0 8px}
+h2.out{margin:20px 4px 0;display:inline-block;background:#fff;padding:5px 16px;border-radius:99px}
+.card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;padding:12px;margin-top:12px}
+.thumb svg{width:100%;aspect-ratio:1;border-radius:12px;display:block}
+h3{margin:4px 0;font-size:17px;line-height:1.35;color:#17331f}.body p{margin:0;font-size:14.5px}
+.tag{font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px}.t0{background:#dff3ff;color:#17618f}.t1{background:#ffeadb;color:#9a4b14}.t2{background:#eee8ff;color:#5638a8}.t3{background:#e0f6e6;color:#1d6b3c}
+.src{font-size:13px;margin-top:6px}a{color:#17708f;overflow-wrap:anywhere}
+details{grid-column:1/-1;border-top:1px dashed #b9dcc1;padding-top:8px}summary{cursor:pointer;font-weight:700;color:#1f7a45;font-size:14px}
+dt{font-weight:700;margin-top:8px;color:#9a6500}dd{margin:0;font-size:15px}dd p{margin:0 0 6px;font-size:15px}
+ol,ul{padding-left:20px}li{margin:6px 0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid #cfe7d5;padding:6px;text-align:left}th{background:#e9f7ec}
+@media(max-width:420px){.card{grid-template-columns:92px minmax(0,1fr)}h3{font-size:16px}}
+/* ô ngày */
+details.day{display:block;border:0;padding:0;grid-column:auto}
+details.day>summary{cursor:pointer;font-weight:700;color:#1f7a45;padding:12px;list-style:none;max-width:680px;margin:0 auto;background:rgba(255,255,255,.94);border-radius:14px}
+details.day>summary::-webkit-details-marker{display:none}
+</style></head>
+<body>
+<canvas id="snowfall"></canvas>
+<div class="wrapper"><div id="days"></div></div>
+<div id="app" data-base="../days/report/" data-title="Report tin sáng"></div>
+<script src="../app.js"></script>
+</body></html>
